@@ -1,0 +1,5 @@
+# Core dependencies
+openai>=1.0.0
+
+# For production LLM integration, you can also use:
+# anthropic>=0.18.0
